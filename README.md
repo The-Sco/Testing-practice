@@ -1,0 +1,1 @@
+A practical exercise from The Odin Project course for learning testing.
